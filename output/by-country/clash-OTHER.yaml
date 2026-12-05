@@ -5,18 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.21.7.133
-  port: 80
+  server: US032021.ssgreen.org
+  port: 443
   udp: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 918206e7-0429-423a-b36d-6154fb801761
   alterId: 0
   cipher: auto
+  tls: true
+  servername: US032021.ssgreen.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /wes
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: US032021.ssgreen.org
 proxy-groups:
 - name: PROXIES
   type: select
