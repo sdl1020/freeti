@@ -5,6 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
+  server: 172.67.68.132
+  port: 2083
+  udp: true
+  type: vless
+  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
+  tls: true
+  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   server: 201.4.100.9
   port: 443
   udp: true
@@ -16,18 +31,7 @@ proxies:
     public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 132.243.223.7
-  port: 443
-  udp: true
-  type: trojan
-  password: RYu8qCUwDP80Ts6d36977u6o0ea1qb0U
-  sni: fl.global-cdn.org
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ajv
+  client-fingerprint: chrome
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
   server: 45.145.56.45
   port: 443
