@@ -6,21 +6,21 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "144.31.130.96",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "server": "90.156.218.126",
+      "server_port": 18563,
+      "uuid": "fe46a700-2331-4940-9b05-21c9d5ae87b1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tr1.nfnpx.online",
+        "server_name": "www.oracle.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-          "short_id": "76fcb5564b425e62"
+          "public_key": "aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc",
+          "short_id": "89e0494514ec"
         }
       }
     },

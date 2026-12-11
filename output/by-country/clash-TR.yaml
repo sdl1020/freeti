@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  server: 144.31.130.96
-  port: 443
+  server: 90.156.218.126
+  port: 18563
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
-  client-fingerprint: chrome
+    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
+    short-id: 89e0494514ec
+  servername: www.oracle.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
