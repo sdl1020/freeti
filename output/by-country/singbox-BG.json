@@ -6,20 +6,21 @@
     {
       "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - xiaohe",
-      "server": "p2real4.greewebservices.ir",
-      "server_port": 1340,
-      "uuid": "0dae9c97-b08e-498b-8d9e-84ac68b82cc1",
+      "server": "network.ezhiknet.work",
+      "server_port": 80,
+      "uuid": "2b13caf5-073d-4e98-8026-0c613ad6324e",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "play.googleapis.com",
+        "server_name": "de.drom-buy.help",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
-          "short_id": "9b60d3"
+          "fingerprint": "edge"
         }
       }
     },
