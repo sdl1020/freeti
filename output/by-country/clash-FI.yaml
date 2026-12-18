@@ -25,12 +25,18 @@ proxies:
   servername: fi.nepulsed.org
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 213.176.92.148
-  port: 40647
+  server: 109.66.98.89
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  type: vless
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
