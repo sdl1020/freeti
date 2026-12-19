@@ -30,14 +30,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 04 - xiaohe
-  server: 144.31.171.1
+  server: 144.31.171.12
   port: 443
   udp: true
   type: vless
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
   servername: pl2.omgcloud.ru
-  skip-cert-verify: false
+  skip-cert-verify: true
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
