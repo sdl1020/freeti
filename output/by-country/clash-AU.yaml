@@ -41,7 +41,7 @@ proxies:
   type: trojan
   password: UX82473651
   sni: inviting-serval.otter826.click
-  skip-cert-verify: true
+  skip-cert-verify: false
 - name: 🇦🇺 澳大利亚 (Australia) 06 - xiaohe
   server: 158.173.18.208
   port: 1270
